@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/EstoreAgents/" />
+  <Folder Name="/EstoreAgents/ProductAgents/">
+    <Project Path="EstoreAgents/ProductAgents/ProductAgent.API/ProductAgent.API.csproj" />
+    <Project Path="EstoreAgents/ProductAgents/ProductAgent.Aplication/ProductAgent.Aplication.csproj" />
+    <Project Path="EstoreAgents/ProductAgents/ProductAgent.Domain/ProductAgent.Domain.csproj" />
+    <Project Path="EstoreAgents/ProductAgents/ProductAgent.Infrastructure/ProductAgent.Infrastructure.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,12 @@
+D:\GIT_EStoreAIAgentRepository_1016\EStoreAIAgentProgram\EstoreAgents\ProductAgents\ProductAgent.Aplication\bin\Debug\net10.0\ProductAgent.Aplication.deps.json
+D:\GIT_EStoreAIAgentRepository_1016\EStoreAIAgentProgram\EstoreAgents\ProductAgents\ProductAgent.Aplication\bin\Debug\net10.0\ProductAgent.Aplication.dll
+D:\GIT_EStoreAIAgentRepository_1016\EStoreAIAgentProgram\EstoreAgents\ProductAgents\ProductAgent.Aplication\bin\Debug\net10.0\ProductAgent.Aplication.pdb
+D:\GIT_EStoreAIAgentRepository_1016\EStoreAIAgentProgram\EstoreAgents\ProductAgents\ProductAgent.Aplication\obj\Debug\net10.0\ProductAgent.Aplication.GeneratedMSBuildEditorConfig.editorconfig
+D:\GIT_EStoreAIAgentRepository_1016\EStoreAIAgentProgram\EstoreAgents\ProductAgents\ProductAgent.Aplication\obj\Debug\net10.0\ProductAgent.Aplication.AssemblyInfoInputs.cache
+D:\GIT_EStoreAIAgentRepository_1016\EStoreAIAgentProgram\EstoreAgents\ProductAgents\ProductAgent.Aplication\obj\Debug\net10.0\ProductAgent.Aplication.AssemblyInfo.cs
+D:\GIT_EStoreAIAgentRepository_1016\EStoreAIAgentProgram\EstoreAgents\ProductAgents\ProductAgent.Aplication\obj\Debug\net10.0\ProductAgent.Aplication.csproj.CoreCompileInputs.cache
+D:\GIT_EStoreAIAgentRepository_1016\EStoreAIAgentProgram\EstoreAgents\ProductAgents\ProductAgent.Aplication\obj\Debug\net10.0\ProductAgent.Aplication.dll
+D:\GIT_EStoreAIAgentRepository_1016\EStoreAIAgentProgram\EstoreAgents\ProductAgents\ProductAgent.Aplication\obj\Debug\net10.0\refint\ProductAgent.Aplication.dll
+D:\GIT_EStoreAIAgentRepository_1016\EStoreAIAgentProgram\EstoreAgents\ProductAgents\ProductAgent.Aplication\obj\Debug\net10.0\ProductAgent.Aplication.pdb
+D:\GIT_EStoreAIAgentRepository_1016\EStoreAIAgentProgram\EstoreAgents\ProductAgents\ProductAgent.Aplication\obj\Debug\net10.0\ref\ProductAgent.Aplication.dll
+D:\GIT_EStoreAIAgentRepository_1016\EStoreAIAgentProgram\EstoreAgents\ProductAgents\ProductAgent.Aplication\obj\Debug\net10.0\ProductA.1A7420AE.Up2Date
